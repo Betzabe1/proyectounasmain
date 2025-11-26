@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Uñas - Estética</title>
+  <meta
+    name="description"
+    content="Un emprendimiento dedicado a satisfacer la estetica de las chicas en sus uñas." />
+  <meta name="keywords" content="" />
+
+  <!-- Favicons -->
+  <link href="" rel="icon" />
+  <link href="" rel="apple-touch-icon" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet" />
+
+  <!-- Vendor CSS Files -->
+  <link
+    href="assets/vendor/bootstrap/css/bootstrap.min.css"
+    rel="stylesheet" />
+  <link
+    href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+    rel="stylesheet" />
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+  <link
+    href="assets/vendor/glightbox/css/glightbox.min.css"
+    rel="stylesheet" />
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/driver.js@1.0.1/dist/driver.css" />
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  </head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-nav">
+        <div class="container-fluid">
+          <a class="a" href="#">Agergar Diseño</a>
+          
+  
+            <span class="navbar-text">
+              <i title="Cerrar esta ventana" class="fa-solid fa-x" style="color: white; font-size:22px;" onclick="cerrarPagina()"></i>           
+             </span>
+          </div>
+        </div>
+      </nav>
+<br>
+<div class="container">
+      <form  class="form-add mt-10" id="">
+        <h2 class="text-center">Agrega tu diseño y Agenda tu cita</h2>
+        <br>
+<br>
+        <div class="icon-wrapper">
+          <img id="image-preview" class="image-preview" style="display: none;" >
+          <i class="fa-solid fa-image" style="font-size: 230px;"></i>
+        </div>
+        <br>
+        
+        <!-- Botón para seleccionar o tomar una foto -->
+        <div class="button-wrapper">
+          <label title="Dar clic para seleccionar imagen" class="btn-up" for="upload-photo" class="btn-upload">
+            Seleccionar Imagen
+          </label>
+          <input type="file" id="upload-photo" accept="image/*" capture="camera" style="display: none;" onchange="previewImage(event)">
+        </div>
+        <br>
+        <textarea class="coment-textarea" name="descripcion" placeholder="Comentarios adiocionales sobre el diseño" id="descripcion"></textarea>
+        <br>
+
+        <div class="date-container">
+          <label for="">Fecha:</label>
+          <input class="custom-date-input" type="date" id="fecha" name="fecha" /> 
+        </div>
+        <br>
+
+        
+        <div class="date-container">
+          
+          <label for="hora">Hora</label>
+          <select name="hora" id="hora" class="form-select" required>
+            <option disabled selected>Selecciona la hora</option>
+            <optgroup label="Mañana">
+              <option value="10:00 am">10:00 am</option>
+              <option value="11:00 am">11:00 am</option>
+            </optgroup>
+            <optgroup label="Tarde">
+              <option value="12:00 pm">12:00 pm</option>
+              <option value="01:00 pm">01:00 pm</option>
+              <option value="02:00 pm">02:00 pm</option>
+            </optgroup>
+          </select>
+        </div>
+        <br>
+       
+        <br>
+        <button title="Dar click aquí" class="btn-Ag">Agendar Cita</button>
+      </form>
+</div>
+
+
+
+     <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/driver.js@1.0.1/dist/driver.js.iife.js"></script>
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script> 
+  <script src="js/pages.js"></script>
+</body>
+</html>
